@@ -1,0 +1,2 @@
+# aplikasi-baitung
+Baitung adalah aplikasi Android sederhana yang membantu pengguna  berhitung dengan cepat dan mudah. Tampilannya dirancang agar  mudah dipahami oleh siapa saja.
